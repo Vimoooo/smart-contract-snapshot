@@ -12,7 +12,7 @@ if not w3.is_connected():
 if not CONTRACT_ADDRESS:
     raise ValueError("Set CONTRACT_ADDRESS first.")
 
-contract = Web3.to_checksum_address(CONTRACT_ADDRESS)
+ = Web3.to_checksum_address(CONTRACT_ADDRESS)
 
 balance = w3.eth.get_balance(contract)
 code = w3.eth.get_code(contract)
